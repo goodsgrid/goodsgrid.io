@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn about GoodsGrid — your trusted Meesho store for quality kitchen, home, and lifestyle products. Get in touch with us.">
+    <title>About Us — GoodsGrid</title>
+    <link rel="icon" type="image/png" href="images/brandlogo.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/brandlogo.png" alt="GoodsGrid Logo">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html" class="active">About</a>
+                <a href="products.html" class="nav-cta">Shop Now</a>
+            </div>
+            <div class="nav-hamburger" id="navHamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE HEADER ========== -->
+    <div class="page-header">
+        <div class="container">
+            <h1>About GoodsGrid</h1>
+            <p>Our story, our mission, and how to reach us</p>
+        </div>
+    </div>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text fade-in-left">
+                    <h2>We Bring Quality to Your Doorstep</h2>
+                    <p>
+                        <strong>GoodsGrid</strong> is your trusted online store on Meesho, curating the finest products
+                        for your kitchen, home, and lifestyle. We believe everyone deserves access to quality products
+                        at affordable prices.
+                    </p>
+                    <p>
+                        From premium cookware and stylish home decor to smart appliances and everyday essentials — we
+                        handpick every product to ensure it meets our high standards of quality and value.
+                    </p>
+                    <p>
+                        Our mission is simple: to make your shopping experience easy, enjoyable, and rewarding. Every
+                        product in our catalog has been carefully selected, tested, and priced to give you the best deal
+                        possible.
+                    </p>
+                    <div style="margin-top: var(--space-xl);">
+                        <a href="products.html" class="btn btn-primary">
+                            Explore Products
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                                <polyline points="12 5 19 12 12 19" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="about-image fade-in-right">
+                    <img src="images/products one image.png" alt="GoodsGrid Product Collection">
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="about-stats">
+                <div class="stat-card fade-in">
+                    <span class="stat-number">1000+</span>
+                    <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat-card fade-in">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Quality Products</span>
+                </div>
+                <div class="stat-card fade-in">
+                    <span class="stat-number">4.5★</span>
+                    <span class="stat-label">Average Rating</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="section" style="background: var(--color-white);" id="contact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Get In Touch</h2>
+                <div class="accent-line"></div>
+                <p>Have questions? We'd love to hear from you</p>
+            </div>
+            <div class="contact-section fade-in">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <p>Whether you have a question about our products, pricing, or anything else — our team is ready
+                            to help.</p>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📧</div>
+                            <div>
+                                <p>Email Us</p>
+                                <p>hello@goodsgrid.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📱</div>
+                            <div>
+                                <p>WhatsApp</p>
+                                <p>+91 XXXXX XXXXX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">🏪</div>
+                            <div>
+                                <p>Meesho Store</p>
+                                <p>Visit our store on Meesho</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form onsubmit="handleContactSubmit(event)">
+                            <div class="form-group">
+                                <label for="contactName">Your Name</label>
+                                <input type="text" id="contactName" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address</label>
+                                <input type="email" id="contactEmail" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMessage">Message</label>
+                                <textarea id="contactMessage" placeholder="How can we help you?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                Send Message
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="22" y1="2" x2="11" y2="13" />
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/brandlogo.png" alt="GoodsGrid">
+                    <p>Your trusted online destination for quality kitchen, home, and lifestyle products. Curated with
+                        care, delivered with love.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="about.html">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="products.html?category=kitchen">Kitchen</a>
+                    <a href="products.html?category=home-decor">Home Decor</a>
+                    <a href="products.html?category=cleaning">Cleaning</a>
+                    <a href="products.html?category=appliances">Appliances</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="about.html#contact">Contact Us</a>
+                    <a href="#">Shipping Info</a>
+                    <a href="#">Returns Policy</a>
+                    <a href="#">FAQs</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GoodsGrid. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('contactName').value;
+            const email = document.getElementById('contactEmail').value;
+            const message = document.getElementById('contactMessage').value;
+
+            // Open mailto link
+            const subject = encodeURIComponent(`Message from ${name} via GoodsGrid`);
+            const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+            window.location.href = `mailto:hello@goodsgrid.com?subject=${subject}&body=${body}`;
+
+            // Show success feedback
+            const btn = e.target.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '✓ Message Sent!';
+            btn.style.background = '#2ECC71';
+            setTimeout(() => {
+                btn.innerHTML = originalText;
+                btn.style.background = '';
+                e.target.reset();
+            }, 3000);
+        }
+    </script>
+</body>
+
+</html>

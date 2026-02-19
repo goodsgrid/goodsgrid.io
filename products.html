@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse all GoodsGrid products — kitchen, home decor, cleaning supplies, appliances, and more at the best prices.">
+    <title>Products — GoodsGrid</title>
+    <link rel="icon" type="image/png" href="images/brandlogo.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/brandlogo.png" alt="GoodsGrid Logo">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="products.html" class="active">Products</a>
+                <a href="about.html">About</a>
+                <a href="products.html" class="nav-cta">Shop Now</a>
+            </div>
+            <div class="nav-hamburger" id="navHamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE HEADER ========== -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Discover quality products curated just for you</p>
+        </div>
+    </div>
+
+    <!-- ========== PRODUCTS SECTION ========== -->
+    <section class="section">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div class="filter-bar fade-in">
+                <div class="search-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                    <input type="text" id="searchInput" placeholder="Search products..." aria-label="Search products">
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="kitchen">Kitchen</button>
+                    <button class="filter-btn" data-category="home-decor">Home Decor</button>
+                    <button class="filter-btn" data-category="cleaning">Cleaning</button>
+                    <button class="filter-btn" data-category="appliances">Appliances</button>
+                    <button class="filter-btn" data-category="bedding">Bedding</button>
+                    <button class="filter-btn" data-category="organizers">Organizers</button>
+                </div>
+            </div>
+
+            <!-- Products Count -->
+            <p class="products-count" id="productsCount" style="margin-top: var(--space-xl);"></p>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="allProductsGrid">
+                <!-- Products injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA BANNER ========== -->
+    <section class="cta-section">
+        <div class="container fade-in">
+            <h2>Can't Find What You're Looking For?</h2>
+            <p>Reach out to us and we'll help you find the perfect product</p>
+            <a href="about.html#contact" class="btn">
+                Contact Us
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/brandlogo.png" alt="GoodsGrid">
+                    <p>Your trusted online destination for quality kitchen, home, and lifestyle products. Curated with
+                        care, delivered with love.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="about.html">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="products.html?category=kitchen">Kitchen</a>
+                    <a href="products.html?category=home-decor">Home Decor</a>
+                    <a href="products.html?category=cleaning">Cleaning</a>
+                    <a href="products.html?category=appliances">Appliances</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="about.html#contact">Contact Us</a>
+                    <a href="#">Shipping Info</a>
+                    <a href="#">Returns Policy</a>
+                    <a href="#">FAQs</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GoodsGrid. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
